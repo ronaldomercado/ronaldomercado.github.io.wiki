@@ -1,3 +1,7 @@
+
+playlist 
+https://www.youtube.com/playlist?list=PLSs9vFy8fIFHwGdsUX0iw4IFzuy-vkcTL
+
 peer gynt, kristiansand
 https://www.youtube.com/watch?v=7kpqALC8IbI
 
