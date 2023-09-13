@@ -10,3 +10,5 @@ https://www.youtube.com/watch?v=zY4w4_W30aQ&t=1428s
 
 Dmitri Shostakovich - Waltz No. 2 - Klassik Open Air 2015 Nuremberg (TV)
 https://www.youtube.com/watch?v=O4gQEslOKjI
+
+https://music.youtube.com/moods_and_genres
