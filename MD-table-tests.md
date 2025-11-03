@@ -1,5 +1,8 @@
 Old contents of https://github.com/epics-base/epics-base/wiki/2026-EPICS-code%E2%80%90a%E2%80%90thon----document%E2%80%90a%E2%80%90thon-hosted-by-Diamond
 
+old meetings page
+https://epics.anl.gov/meetings/codeathon-23/index.php
+
 As reported in the council report at the EPICS collaboration meeting
 (see slide # 8)
 https://indico.global/event/14049/contributions/135611/attachments/62828/121240/Report%20from%20EPICS%20Council%20Fall%202025.pdf 
