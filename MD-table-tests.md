@@ -11,7 +11,7 @@ Monday
 Tuesday
 
 | Time          | Activity                            |
-| ------------- + ----------------------------------- |
+| ------------- | ----------------------------------- |
 | 9:30 to 10:30 | Arrival and Registrations           |
 | 9:30 onwards  | Introductions and Project Selection |
 |               | Lunch Break                         |
