@@ -1,3 +1,5 @@
+Monday
+
 | Time          | Activity                                   |
 | ------------- | ------------------------------------------ |
 | 9:30 to 10:30 | Arrival and Registrations                  |
@@ -5,3 +7,5 @@
 |               | Lunch Break                                |
 | Afternoon     | Meeting of the EPICS Core Developers Group |
 | 17:00         | End of the day                             |
+
+Tuesday
