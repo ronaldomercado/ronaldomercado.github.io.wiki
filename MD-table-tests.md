@@ -22,7 +22,7 @@ Tuesday
 Wednesday
 
 | Time         | Activity       |
-|--------------+----------------|
+|--------------|----------------|
 | 9:30 onwards | Coding         |
 |              | Lunch Break    |
 | Afternoon    | Coding         |
