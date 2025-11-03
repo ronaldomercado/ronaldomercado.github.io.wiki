@@ -1,51 +1,24 @@
-Monday
+Old contents of https://github.com/epics-base/epics-base/wiki/2026-EPICS-code%E2%80%90a%E2%80%90thon----document%E2%80%90a%E2%80%90thon-hosted-by-Diamond
 
-| Time          | Activity                                   |
-| ------------- | ------------------------------------------ |
-| 9:30 to 10:30 | Arrival and Registrations                  |
-| 9:30 onwards  | Meeting of the EPICS Core Developers Group |
-|               | Lunch Break                                |
-| Afternoon     | Meeting of the EPICS Core Developers Group |
-| 17:00         | End of the day                             |
+As reported in the council report at the EPICS collaboration meeting
+(see slide # 8)
+https://indico.global/event/14049/contributions/135611/attachments/62828/121240/Report%20from%20EPICS%20Council%20Fall%202025.pdf 
 
-Tuesday
+* Confirmed dates: 23 to 26 February 2026
 
-| Time          | Activity                            |
-| ------------- | ----------------------------------- |
-| 9:30 to 10:30 | Arrival and Registrations           |
-| 9:30 onwards  | Introductions and Project Selection |
-|               | Lunch Break                         |
-| Afternoon     | Coding                              |
-| 17:00         | End of the day                      |
+• The plan is to follow the format of 2023’s code-a-thon (*):
 
+  • Monday core developers’ meeting
 
-Wednesday
+  • Tuesday to Friday coding
 
-| Time         | Activity       |
-|--------------|----------------|
-| 9:30 onwards | Coding         |
-|              | Lunch Break    |
-| Afternoon    | Coding         |
-| 17:00        | End of the day |
+  • Able to host about 30 participants
 
+• Social programme: code-a-thon dinner
 
-Thursday
+• Planning to have a website and registrations from early Nov 2025
 
-| Time         | Activity                                                                  |
-|--------------|---------------------------------------------------------------------------|
-| 9:30 onwards | Coding                                                                    |
-|              | Group Photo                                                               |
-|              | Lunch Break                                                               |
-| Afternoon    | Coding                                                                    |
-| 18:00        | Transfer from Diamond House to workshop dinner                            |
-| 20:00        | Transfer from workshop dinner back to Diamond House and to The Bear Hotel |
+• Contact: Ronaldo Mercado ronaldo.mercado@diamond.ac.uk
 
-Friday
-
-| Time         | Activity      |
-|--------------|---------------|
-| 9:30 onwards | Coding        |
-|              | Lunch Break   |
-| 14:00        | Workshop ends |
-
-
+(*) reported on 26/4/23 at the EPICS collaboration meeting
+https://indico.fnal.gov/event/58280/contributions/264578/attachments/166341/221424/Report-from-the-2023-Codeathon.pdf
