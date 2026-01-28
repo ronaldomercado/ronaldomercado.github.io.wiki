@@ -1,0 +1,21 @@
+Debian system update
+====================
+
+Commands to update::
+
+  sudo apt update
+  sudo apt upgrade
+
+Following the steps from the `'setup workstation' pages <https://epics-containers.github.io/main/tutorials/setup_workstation.html>`_
+
+Install 'code' from microsoft::
+
+   sudo dpkg -i code_1.108.2-1769004815_amd64.deb
+
+EPICS extensions
+=================
+
+https://github.com/epics-extensions/tree-sitter-epics
+
+
+
