@@ -12,6 +12,8 @@ Install 'code' from microsoft::
 
    sudo dpkg -i code_1.108.2-1769004815_amd64.deb
 
+The download link is `Download visual studio code <https://code.visualstudio.com/download>`_
+
 EPICS extensions
 =================
 
@@ -28,6 +30,13 @@ workstation detail
     Release:	24.04
     Codename:	noble
 
+
+Docker vs podman
+================
+
+Docker requires admin access, then it's better to use podman. Removing docker is::
+
+   sudo apt autoremove docker-compose-v2
 
 
 
