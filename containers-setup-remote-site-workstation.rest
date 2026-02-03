@@ -38,5 +38,6 @@ Docker requires admin access, then it's better to use podman. Removing docker is
 
    sudo apt autoremove docker-compose-v2
 
-![test image](https://github.com/ronaldomercado/ronaldomercado.github.io/blob/master/image-2026-1-28_14-18-29.png)
+.. image:: https://github.com/ronaldomercado/ronaldomercado.github.io/blob/master/image-2026-1-28_14-18-29.png
+   :scale: 30%
 
