@@ -1,0 +1,1 @@
+This follows the previous `page <https://github.com/ronaldomercado/ronaldomercado.github.io/wiki/containers-setup-remote-site-workstation>`_.
