@@ -1,1 +1,11 @@
 This follows the previous `page <https://github.com/ronaldomercado/ronaldomercado.github.io/wiki/containers-setup-remote-site-workstation>`_.
+
+The `tutorial step <https://epics-containers.github.io/main/tutorials/create_beamline.html>`_ 'create a beamline'. ::
+
+  $ source ec-venv/bin/activate
+
+Copier is installed. ::
+
+  (ec-venv) tempuser@tempuser-Precision-Tower-3430:~$ pip list | grep copier
+  copier                 9.11.3
+
