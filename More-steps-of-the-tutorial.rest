@@ -22,3 +22,9 @@ Setting up the github ssh keys
 ==============================
 
 It turns out that I don't have the key setup in github. Troubleshooting time.
+
+The solution thanks to stack overflow was::
+
+   ssh-keygen -y -f ~/.ssh/id_rsa > ~/.ssh/id_rsa.pub
+
+Now off to set this as the key for github.
