@@ -9,3 +9,16 @@ Copier is installed. ::
   (ec-venv) tempuser@tempuser-Precision-Tower-3430:~$ pip list | grep copier
   copier                 9.11.3
 
+Copy step
+=========
+
+The command is::
+
+  $ copier copy https://github.com/epics-containers/services-template-compose t01-services
+
+I chose the name 't16k'.
+
+Setting up the github ssh keys
+==============================
+
+It turns out that I don't have the key setup in github. Troubleshooting time.
