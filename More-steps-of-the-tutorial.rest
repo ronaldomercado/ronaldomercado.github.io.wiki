@@ -28,3 +28,5 @@ The solution thanks to stack overflow was::
    ssh-keygen -y -f ~/.ssh/id_rsa > ~/.ssh/id_rsa.pub
 
 Now off to set this as the key for github.
+Question: Could this have been done using personal access tokens?
+That was among the `first steps <https://epics-containers.github.io/main/tutorials/setup_workstation.html#set-up-a-developer-workstation>`_ in the tutorial.
