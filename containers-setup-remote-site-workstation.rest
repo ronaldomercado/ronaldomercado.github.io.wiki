@@ -38,6 +38,30 @@ Docker requires admin access, then it's better to use podman. Removing docker is
 
    sudo apt autoremove docker-compose-v2
 
+Test of including an image
+==========================
+
 .. image:: https://github.com/ronaldomercado/ronaldomercado.github.io/blob/master/image-2026-1-28_14-18-29.png
    :scale: 30%
 
+Troubleshooting tutorial
+========================
+
+With help from a colleague I found that the command works as per the `tutorial <https://epics-containers.github.io/main/tutorials/launch_example.html>`_ ::
+
+  docker compose up -d
+
+I had problems later attempting to use these test commands: ::
+
+   # use caget/put locally
+   export EPICS_CA_ADDR_LIST=127.0.0.1:5094
+   caget BL01T-DI-CAM-01:DET:Acquire_RBV
+
+It turned out that I was trying the commands on a different terminal that was missing this other setting in its environment: ::
+
+   export EPICS_CA_NAME_SERVERS=127.0.0.1:9064
+
+More steps of the tutorial
+==========================
+
+https://epics-containers.github.io/main/tutorials/create_beamline.html
