@@ -37,3 +37,8 @@ Deploy example
 The tutorial page is here: `link <https://epics-containers.github.io/main/tutorials/deploy_example.html>`_
 
 The link to 'actions' for the test t16k-services would be https://github.com/ronaldomercado/t16k-services/actions
+
+In `this section <https://epics-containers.github.io/main/tutorials/deploy_example.html#deploy-the-example-ioc-instance>`_ of the tutorial, 
+I think there is a typo, where it mentions compose.yml, I think it should say compose.yaml
+
+
