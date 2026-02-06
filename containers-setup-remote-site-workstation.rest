@@ -49,6 +49,10 @@ Docker compose is then downloaded as a blob and made executable. md5sum is::
     $ md5sum /usr/local/bin/docker-compose 
     bf0e2b40c049fafca5ac3861e949089b  /usr/local/bin/docker-compose
 
+The tutorial mentions that some distributions package docker-compose.
+Indeed Fedora 43 does. There is the package 'docker-compose' that when installed pulls as dependencies these two other:
+'moby-filesystem' https://github.com/moby/moby and 'docker-compose-switch' https://github.com/docker/compose-switch
+
 Test of including an image
 ==========================
 
