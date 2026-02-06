@@ -38,6 +38,17 @@ Docker requires admin access, then it's better to use podman. Removing docker is
 
    sudo apt autoremove docker-compose-v2
 
+When using podman, still use docker compose (v1 of docker compose, also known as `docker-compose`).
+
+The instructions come from `Install the Docker Compose standalone (Legacy)`_ (accessed Feb 2026).
+
+.. _`Install the Docker Compose standalone (Legacy)`: https://docs.docker.com/compose/install/standalone
+
+Docker compose is then downloaded as a blob and made executable. md5sum is::
+
+    $ md5sum /usr/local/bin/docker-compose 
+    bf0e2b40c049fafca5ac3861e949089b  /usr/local/bin/docker-compose
+
 Test of including an image
 ==========================
 
