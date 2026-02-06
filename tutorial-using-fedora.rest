@@ -1,0 +1,21 @@
+Workstation setup
+=================
+
+There are errors when using the setup ::
+
+    $ docker compose up -d
+    >>>> Executing external compose provider "/usr/libexec/docker/cli-plugins/docker-compose". Please see podman-compose(1) for how to disable this message. <<<<
+
+    validating /home/polka/example-services/compose.yaml: services.epics-opis.security_opt items at 0 and 1 are equal
+    Error: executing /usr/libexec/docker/cli-plugins/docker-compose up -d: exit status 1
+
+I am using the package docker-compose. The lst few packages installed on my test system are::
+
+    docker-compose-switch-1.0.5-6.fc43.x86_64     Fri 06 Feb 2026 11:04:55 GMT
+    docker-compose-5.0.2-1.fc43.x86_64            Fri 06 Feb 2026 11:04:55 GMT
+    moby-filesystem-29.2.0-1.fc43.noarch          Fri 06 Feb 2026 11:04:54 GMT
+
+docker-compose-switch and moby-filesystem were pulled as dependencies of the 'docker-compose' available in Fedora.
+
+I will try with the 'stand-alone' version of docker-compose (legacy).
+
