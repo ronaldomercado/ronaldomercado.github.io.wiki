@@ -1,0 +1,18 @@
+iocs internal to diamond
+========================
+
+Example ioc using builder2ibek::
+
+   gitlab :: controls/accelerator/rf-services
+
+Image it uses is described using values.yaml
+
+image used is 
+
+controls/containers/iocs/ioc-linac-rf/ioc-linac-rf-linux-runtime:2026.1.2
+
+Example ioc using pmac image
+============================
+
+image is ghcr.io/epics-containers/ioc-pmac-runtime:2025.9.2
+
