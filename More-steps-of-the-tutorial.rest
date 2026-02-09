@@ -67,5 +67,14 @@ This section of the tutorial mentions the wrong file
 
 https://epics-containers.github.io/main/tutorials/create_ioc.html#update-the-services-list 
 
-The file should be `compose.yaml` instead of `compose.yml`
+The file should be `compose.yaml` instead of `compose.yml`it's IP address
+
+Assigning IP address
+====================
+
+On the ubuntu system I am testing I can configure the ip address on the ethernet interface using the widgets:
+
+.. image:: network-widget-screenshot.png
+
+
 
