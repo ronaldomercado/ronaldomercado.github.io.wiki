@@ -13,7 +13,7 @@ Copy step
 =========
 
 The command is::
-
+https://epics-containers.github.io/main/tutorials/create_ioc.html#update-the-services-list
   $ copier copy https://github.com/epics-containers/services-template-compose t01-services
 
 I chose the name 't16k'.
@@ -59,4 +59,13 @@ Further down, in the "IOC Instance Config" section, there is this other link tha
 https://github.com/epics-containers/ioc-template/blob/main/ioc/start.sh
 
 "The config folder can contain a variety of different files as listed here."
+
+Nit picking
+===========
+
+This section of the tutorial mentions the wrong file
+
+https://epics-containers.github.io/main/tutorials/create_ioc.html#update-the-services-list 
+
+The file should be `compose.yaml` instead of `compose.yml`
 
