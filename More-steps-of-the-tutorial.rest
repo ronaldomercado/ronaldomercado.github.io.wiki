@@ -77,7 +77,7 @@ On the ubuntu system I am testing I can configure the ip address on the ethernet
 .. image:: ../raw/master/network-widget-screenshot.png1
    :scale: 10%
 
-
+More text
 
 .. <img width="1628" height="966" alt="controls-scr-example-services" src="https://github.com/user-attachments/assets/9942033b-0a2c-4e77-ac28-8a3816bd03ce" />
 
