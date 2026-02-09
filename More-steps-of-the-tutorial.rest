@@ -74,7 +74,8 @@ Assigning IP address
 
 On the ubuntu system I am testing I can configure the ip address on the ethernet interface using the widgets:
 
-.. image:: network-widget-screenshot.png
+.. image:: https://github.com/ronaldomercado/ronaldomercado.github.io/blob/master/network-widget-screenshot.png
+   :scale: 30%
 
 
 
