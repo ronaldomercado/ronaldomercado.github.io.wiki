@@ -16,3 +16,13 @@ Example ioc using pmac image
 
 image is ghcr.io/epics-containers/ioc-pmac-runtime:2025.9.2
 
+  gitlab :: controls/beamline/i19-services
+
+path services/bl19i-mo-dcm-01
+
+Ibek description in controls/beamline/i19-services/bl19i-mo-dcm-01/config/ioc.yaml
+
+The conversion pointed to is
+https://github.com/epics-containers/builder2ibek
+
+
