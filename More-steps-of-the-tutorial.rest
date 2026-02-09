@@ -42,3 +42,21 @@ In `this section <https://epics-containers.github.io/main/tutorials/deploy_examp
 I think there is a typo, where it mentions compose.yml, I think it should say compose.yaml
 
 
+Tutorial updates?
+=================
+
+There seems to be a broken link from this tutorial page
+https://epics-containers.github.io/main/tutorials/create_ioc.html
+
+The introduction section mentions the config folder with this link that works
+
+https://github.com/epics-containers/ioc-template/blob/main/template/ioc/start.sh 
+
+"The configuration files in the config folder can take a number of forms listed here."
+
+Further down, in the "IOC Instance Config" section, there is this other link that does not work
+
+https://github.com/epics-containers/ioc-template/blob/main/ioc/start.sh
+
+"The config folder can contain a variety of different files as listed here."
+
