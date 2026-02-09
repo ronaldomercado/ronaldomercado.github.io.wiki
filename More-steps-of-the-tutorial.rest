@@ -61,7 +61,7 @@ https://github.com/epics-containers/ioc-template/blob/main/ioc/start.sh
 "The config folder can contain a variety of different files as listed here."
 
 Nit picking
-===========
+===========1
 
 This section of the tutorial mentions the wrong file
 
@@ -74,9 +74,13 @@ Assigning IP address
 
 On the ubuntu system I am testing I can configure the ip address on the ethernet interface using the widgets:
 
-.. image:: ../raw/master/network-widget-screenshot.png
+.. image:: ../raw/master/network-widget-screenshot.png1
    :scale: 10%
 
 
 
-<img width="1628" height="966" alt="controls-scr-example-services" src="https://github.com/user-attachments/assets/9942033b-0a2c-4e77-ac28-8a3816bd03ce" />
+.. <img width="1628" height="966" alt="controls-scr-example-services" src="https://github.com/user-attachments/assets/9942033b-0a2c-4e77-ac28-8a3816bd03ce" />
+
+.. image:: https://github.com/user-attachments/assets/9942033b-0a2c-4e77-ac28-8a3816bd03ce
+   :scale: 30%
+
