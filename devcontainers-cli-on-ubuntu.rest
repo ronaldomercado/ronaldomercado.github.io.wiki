@@ -2,6 +2,7 @@ Setting up
 ==========
 
   sudo apt install nodejs
+
   sudo apt install npm
 
 I then set up npm to *not* use a global location:
