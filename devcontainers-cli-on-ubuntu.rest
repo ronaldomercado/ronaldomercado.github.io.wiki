@@ -1,0 +1,21 @@
+Setting up
+==========
+
+  sudo apt install nodejs
+  sudo apt install npm
+
+I then set up npm to *not* use a global location:
+
+  npm config set prefix '~/.local/'
+  mkdir -p ~/.local/bin
+  echo 'export PATH="$HOME/.local/bin/:$PATH"' >> ~/.bashrc
+
+Container up
+============
+
+The command to start a container is now:
+
+  $ devcontainer up --workspace-folder . --docker-path /usr/bin/podman ----docker-compose-path /usr/local/bin/docker-compose
+
+
+  
