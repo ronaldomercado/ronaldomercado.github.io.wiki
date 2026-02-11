@@ -8,7 +8,9 @@ Setting up
 I then set up npm to *not* use a global location:
 
   npm config set prefix '~/.local/'
+
   mkdir -p ~/.local/bin
+
   echo 'export PATH="$HOME/.local/bin/:$PATH"' >> ~/.bashrc
 
 Container up
