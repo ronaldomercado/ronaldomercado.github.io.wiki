@@ -50,13 +50,3 @@ console messages are::
   root ➜ /epics/generic-source/ibek-support 
   $ setcap
   bash: setcap: command not found
-ubuntu4_amd64.deb ...
-  Unpacking inetutils-ping (2:2.5-3ubuntu4) ...
-  Setting up inetutils-ping (2:2.5-3ubuntu4) ...
-  Processing triggers for man-db (2.12.0-4build2) ...
-  root ➜ /epics/generic-source/ibek-support 
-  $ ping 172.23.243.14
-  ping: Lacking privilege for icmp socket.
-  root ➜ /epics/generic-source/ibek-support 
-  $ setcap
-  bash: setcap: command not found
