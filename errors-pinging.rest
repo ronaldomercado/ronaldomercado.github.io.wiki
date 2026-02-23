@@ -1,3 +1,11 @@
+Set up
+======
+Commands::
+
+  podman run -dit --network=host ghcr.io/epics-containers/ioc-pmac-developer:2025.8.4 /bin/bash
+  podman exec -it hardcore_sutherland  /bin/bash
+
+
 Problems
 ========
 console messages are::
