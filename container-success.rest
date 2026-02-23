@@ -1,0 +1,29 @@
+Rudimentary session
+===================
+
+Using the container ioc-pmac-developer::
+
+  root ➜ /epics/ioc 
+  $ bin/linux-x86_64/ioc
+  epics> pwd
+  /epics/generic-source/ioc
+  epics> dbLoadDatabase "dbd/ioc.dbd"
+  
+  epics> ioc_registerRecordDeviceDriver(pdbbase)
+  INFO: PVXS QSRV2 is loaded, permitted, and ENABLED.
+  epics> drvAsynPowerPMACPortConfigure("SSHP","172.23.243.14", "root", "deltatau", "0", "0", "0")
+  epics> pmacCreateController("pwbrick", "SSHP", 0, 4, 100, 1000)
+  2026/02/23 16:51:35.987 pmacMessageBroker::getConnectedStatus Connection to hardware restored
+  pmacController:getCpuNumCores: CPU type arm,LS1021A
+  pmacController:getCpuNumCores: Number of cores 2
+  epics> pmacCreateAxes("pwbrick", 4)
+  epics> iocInit
+  Starting iocInit
+  ############################################################################
+  ## EPICS R7.0.9.1-DEV
+  ## Rev. R7.0.9-178-gf4e1019ebe40fb0bb327-dirty
+  ## Rev. Date Git: 2025-07-21 10:23:12 -0500
+  ############################################################################
+  iocRun: All initialization complete
+  epics> 
+  2026/02/23 16:52:06.230 SSHP: cleanup locking error
