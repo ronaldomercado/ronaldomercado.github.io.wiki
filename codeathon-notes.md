@@ -25,3 +25,11 @@ https://epics-containers.github.io/main/tutorials/setup_workstation.html#install
 bugs
 
 https://github.com/epics-docs/epics-docs/labels/Codeathon
+
+project ideas
+
+https://github.com/epics-base/epics-base/wiki/2026-Codeathon-project-ideas
+
+event page
+
+https://github.com/epics-base/epics-base/wiki/2026-EPICS-Codeathon-and-Documentathon-hosted-by-Diamond
