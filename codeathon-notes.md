@@ -22,4 +22,6 @@ epics containers page
 
 https://epics-containers.github.io/main/tutorials/setup_workstation.html#installation-steps
 
+bugs
 
+https://github.com/epics-docs/epics-docs/labels/Codeathon
