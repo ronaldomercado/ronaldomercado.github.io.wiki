@@ -33,3 +33,21 @@ https://github.com/epics-base/epics-base/wiki/2026-Codeathon-project-ideas
 event page
 
 https://github.com/epics-base/epics-base/wiki/2026-EPICS-Codeathon-and-Documentathon-hosted-by-Diamond
+
+
+````
+((env1) ) 2026-Feb-24 15:54[rjq35657@diamtr620 epics-docs]$ git diff CONTRIBUTING.md
+diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md
+index abe0f5d..3232516 100644
+--- a/CONTRIBUTING.md
++++ b/CONTRIBUTING.md
+@@ -189,6 +189,7 @@ From the pip website:
+ ``` console
+ $ python -m venv venv                  # Create a virtual environment for your local build
+ $ . venv/bin/activate                  # Activate it
++$ python -m pip install --upgrade pip  # upgrade pip
+ $ pip install -r requirements-dev.txt
+ $ sphinx-autobuild . ./_build/html
+ ```
+
+````
