@@ -17,3 +17,9 @@ local build
 
 file:///scratch/ronaldo/epics-docs/_build/html/process-database/EPICS_Process_Database_Concepts.html
 
+
+epics containers page
+
+https://epics-containers.github.io/main/tutorials/setup_workstation.html#installation-steps
+
+
