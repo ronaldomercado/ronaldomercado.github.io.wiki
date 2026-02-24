@@ -34,6 +34,7 @@ event page
 
 https://github.com/epics-base/epics-base/wiki/2026-EPICS-Codeathon-and-Documentathon-hosted-by-Diamond
 
+Note about possible change for the documentation
 
 ````
 ((env1) ) 2026-Feb-24 15:54[rjq35657@diamtr620 epics-docs]$ git diff CONTRIBUTING.md
