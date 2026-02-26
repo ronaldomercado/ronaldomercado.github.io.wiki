@@ -1,6 +1,7 @@
 Task about documentation
 
 https://github.com/epics-docs/epics-docs/issues/115
+pull request https://github.com/epics-docs/epics-docs/pull/173
 
 issue #160
 
