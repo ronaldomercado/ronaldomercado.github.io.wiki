@@ -1,8 +1,6 @@
 Task about documentation
 
-To merge
-
-https://github.com/epics-docs/epics-docs/pull/156
+https://github.com/epics-docs/epics-docs/issues/115
 
 issue #160
 
