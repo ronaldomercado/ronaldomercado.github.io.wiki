@@ -9,14 +9,14 @@ https://itsfoss.com/no-remote-ref-found-flatpak/
 
 begin
 ::
-  sudo apt install flatpak
-  flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-  flatpak install flathub app.devsuite.Ptyxis
+  $ sudo apt install flatpak
+  $ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+  $ flatpak install flathub app.devsuite.Ptyxis
 
 
 end
 
 To run the app
 ::
-  flatpak run app.devsuite.Ptyxis
+  $ flatpak run app.devsuite.Ptyxis
 
