@@ -15,3 +15,8 @@ begin
 
 
 end
+
+To run the app
+::
+  flatpak run app.devsuite.Ptyxis
+
