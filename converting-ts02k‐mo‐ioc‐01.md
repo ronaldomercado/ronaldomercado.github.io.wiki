@@ -30,4 +30,8 @@ $(COMMON_DIR)/%.template: %.vdb $(VDB_DEPS)
     @echo "Flattening $< to produce $@ "
     EPICS_DB_INCLUDE_PATH=.:.. flatdb.sh --disable-macro-warnings $< $@
 
+Local rule for the makefile
+
+NX102_axisexp.template: NX102_axisexp.vdb
+    EPICS_DB_INCLUDE_PATH=. flatdb.sh --disable-macro-warnings $< $@
 
