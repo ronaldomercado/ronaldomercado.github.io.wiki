@@ -31,7 +31,7 @@ $(COMMON_DIR)/%.template: %.vdb $(VDB_DEPS)
     EPICS_DB_INCLUDE_PATH=.:.. flatdb.sh --disable-macro-warnings $< $@
 ```
 Local rule for the makefile
-
+```
 NX102_axisexp.template: NX102_axisexp.vdb
     EPICS_DB_INCLUDE_PATH=. flatdb.sh --disable-macro-warnings $< $@
-
+```
