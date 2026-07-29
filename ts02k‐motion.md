@@ -66,3 +66,6 @@ make: *** [/epics/epics-base/configure/RULES_DIRS:85: iocBoot/iocTS02K-MO-IOC-01
 root ➜ /epics/ts02k-motion (epics7 ✗)
 
 ```
+
+I need a rule for the creation of stTS02K-MO-IOC-01.boot 
+I did not know there was a target 'inc' ....
