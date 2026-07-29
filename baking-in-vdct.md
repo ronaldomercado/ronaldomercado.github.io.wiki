@@ -1,0 +1,30 @@
+vdct
+
+```
+COPY vdct/patchScript.txt /epics/patchScript.txt
+RUN cd /epics && \
+    git clone https://github.com/epics-extensions/VisualDCT.git \
+    -b v2.8.4 extensions/VisualDCT && \
+    cd /epics/extensions/VisualDCT && \
+    mvn install && \
+    ln -s target/VisualDCT-2.8.4.jar VisualDCT.jar && \
+    patch < /epics/patchScript.txt && \
+    rm /epics/patchScript.txt
+
+
+```
+
+Where the patching has to do with replacing /bin/sh with /bin/bash
+The contents of the patch are
+```
+diff --git a/flatdb.sh b/flatdb.sh
+index 9312a8a..31f5992 100755
+--- a/flatdb.sh
++++ b/flatdb.sh
+@@ -1,4 +1,4 @@
+-#!/bin/sh
++#!/bin/bash
+ # VisualDCT flatdb run script
+
+ if [ -z "$VDCT_HOME" ]; then
+```
