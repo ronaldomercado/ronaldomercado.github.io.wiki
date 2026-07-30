@@ -13,6 +13,10 @@ $(COMMON_DIR)/%.template: %.vdb $(VDB_DEPS)
 ```
 
 ```
+RUN apt-get update -y && \
+    apt-get install -y  openjdk-25-jdk-headless maven && \
+    rm -rf /var/lib/apt/lists/*
+
 COPY vdct/patchScript.txt /epics/patchScript.txt
 RUN cd /epics && \
     git clone https://github.com/epics-extensions/VisualDCT.git \
