@@ -30,10 +30,10 @@ index 9312a8a..31f5992 100755
 ```
 
 
-insertionDevice/insertionDeviceApp/Db
-insertionDevice/insertionDeviceApp/Db4
-insertionDevice/insertionDeviceApp/Db2
-insertionDevice/insertionDeviceApp/Db3
+- insertionDevice/insertionDeviceApp/Db
+- insertionDevice/insertionDeviceApp/Db4
+- insertionDevice/insertionDeviceApp/Db2
+- insertionDevice/insertionDeviceApp/Db3
 
 
 ```
