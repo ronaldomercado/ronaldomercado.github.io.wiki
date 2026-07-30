@@ -36,5 +36,7 @@ The recipe will also depend on ibek-support with extra entries added for
 idPLC and idMotion, now published to github under 'ronaldomercado'
 
 Links are:
-[ioc-pmac runtime packages](https://github.com/epics-containers/ioc-pmac/pkgs/container/ioc-pmac-runtime)
-[ibek-support at ronaldomercado](https://github.com/ronaldomercado/ibek-support)
+
+- [ioc-pmac runtime packages](https://github.com/epics-containers/ioc-pmac/pkgs/container/ioc-pmac-runtime)
+- [ibek-support at ronaldomercado](https://github.com/ronaldomercado/ibek-support)
+
