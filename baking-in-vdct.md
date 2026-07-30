@@ -28,3 +28,23 @@ index 9312a8a..31f5992 100755
 
  if [ -z "$VDCT_HOME" ]; then
 ```
+
+
+```
+ifeq ($(EPICS_BASE),/dls_sw/epics/R3.14.12.7/base)
+
+FLATDB=flatdb
+
+else
+
+FLATDB=flatdb.sh
+
+../O.Common/NX102_axisexp.template: ../NX102_axisexp.vdb
+    EPICS_DB_INCLUDE_PATH=.:.. $(FLATDB) --disable-macro-warnings $< $@
+
+NX102_axisexp.template.d:
+    touch NX102_axisexp.template.d
+
+endif
+
+```
