@@ -1,5 +1,17 @@
 vdct
 
+Rule
+/dls_sw/epics/R3.14.12.7/base/configure/RULES.Dls
+
+```
+# flatten any vdb files into a template file
+$(COMMON_DIR)/%.template: %.vdb $(VDB_DEPS)
+    @echo "Flattening $< to produce $@ "
+    flatdb --disable-macro-warnings $< $@
+
+
+```
+
 ```
 COPY vdct/patchScript.txt /epics/patchScript.txt
 RUN cd /epics && \
