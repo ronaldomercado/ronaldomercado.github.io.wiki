@@ -35,8 +35,32 @@ I am using ioc-pmac as a base.
 The recipe will also depend on ibek-support with extra entries added for
 idPLC and idMotion, now published to github under 'ronaldomercado'
 
+I made the image manually.
+I then used podman-commit to rename the image
+Very helpful info 
+```
+podman commit goofy_swartz myapp
+```
+I got tokens to login to github and be able to push the image using podman-push
+```
+podman push ghcr.io/ronaldomercado/myapp:latest
+podman push ghcr.io/ronaldomercado/myapp:v1.0.0
+```
+
 Links are:
 
 - [ioc-pmac runtime packages](https://github.com/epics-containers/ioc-pmac/pkgs/container/ioc-pmac-runtime)
 - [ibek-support at ronaldomercado](https://github.com/ronaldomercado/ibek-support)
+
+- [idPLC at ronaldomercado](https://github.com/ronaldomercado/idPLC)
+- [idMotion at ronaldomercado](https://github.com/ronaldomercado/idMotion)
+- [myapp package](https://github.com/users/ronaldomercado/packages/container/package/myapp)
+
+
+Changes when using flatdb
+
+idPLC uses flatdb to expand a vdb to a template. The old invocation
+with the v2.7.0 version of flatdb did not need to specify the paths of
+epics db includes.  This has changed and I have added a conditional in
+the module to compile using a variant invocation.
 
