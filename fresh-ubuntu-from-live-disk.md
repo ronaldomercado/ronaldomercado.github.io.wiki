@@ -1815,3 +1815,37 @@ ii  zip                                           3.0-13ubuntu0.2               
 ii  zlib1g:amd64                                  1:1.3.dfsg-3.1ubuntu2.1                  amd64        compression library - runtime
 ii  zstd                                          1.5.5+dfsg2-2build1.1                    amd64        fast lossless compression algorithm -- CLI tool
 ```
+
+
+perhaps removoe these
+```
+2026-08-06 12:34:05 install node-widest-line:all <none> 3.1.0-2
+2026-08-06 12:34:05 install nvidia-compute-utils-580:amd64 <none> 580.173.02-0ubuntu0.24.04.1
+2026-08-06 12:34:05 install nvidia-kernel-source-580:amd64 <none> 580.173.02-0ubuntu0.24.04.1
+2026-08-06 12:34:06 install nvidia-dkms-580:amd64 <none> 580.173.02-0ubuntu0.24.04.1
+2026-08-06 12:34:06 install nvidia-utils-580:amd64 <none> 580.173.02-0ubuntu0.24.04.1
+2026-08-06 12:34:07 install xserver-xorg-video-nvidia-580:amd64 <none> 580.173.02-0ubuntu0.24.04.1
+2026-08-06 12:34:07 install nvidia-driver-580:amd64 <none> 580.173.02-0ubuntu0.24.04.1
+2026-08-06 12:34:07 install nvidia-driver-550:amd64 <none> 550.163.01-0ubuntu0.24.04.2
+2026-08-06 12:34:07 install nvidia-firmware-580-580.126.09:amd64 <none> 580.126.09-0ubuntu0.24.04.2
+2026-08-06 12:34:08 install nvidia-prime:all <none> 0.8.17.2
+2026-08-06 12:34:08 install pkgconf-bin:amd64 <none> 1.8.1-2build1
+2026-08-06 12:34:08 install pkgconf:amd64 <none> 1.8.1-2build1
+2026-08-06 12:34:08 install pkg-config:amd64 <none> 1.8.1-2build1
+2026-08-06 12:34:09 install screen-resolution-extra:all <none> 0.18.3ubuntu0.24.04.1
+2026-08-06 12:34:09 install nvidia-settings:amd64 <none> 510.47.03-0ubuntu4.24.04.1
+2026-08-06 12:34:09 install passt:amd64 <none> 0.0~git20240220.1e6f92b-1
+2026-08-06 12:34:09 install plocate:amd64 <none> 1.1.19-2ubuntu2
+2026-08-06 12:34:09 install podman:amd64 <none> 4.9.3+ds1-1ubuntu0.2
+2026-08-06 12:34:10 install slirp4netns:amd64 <none> 1.2.1-1build2
+2026-08-06 12:34:10 install node-npmlog:all <none> 7.0.1+~4.1.4-1
+2026-08-06 12:34:10 install node-tar:all <none> 6.1.13+~cs7.0.5-3
+2026-08-06 12:34:10 install node-gyp:all <none> 9.3.0-3
+2026-08-06 12:34:10 install node-ini:all <none> 3.0.1-2
+2026-08-06 12:34:11 install node-negotiator:all <none> 0.6.3+~0.6.1-1
+2026-08-06 12:34:11 install node-ws:all <none> 8.11.0+~cs13.7.3-2
+2026-08-06 12:34:11 install node-tap:all <none> 16.3.7+ds1+~cs50.9.19-4
+2026-08-06 12:34:11 install npm:all <none> 9.2.0~ds1-2
+2026-08-06 12:34:11 install ssh-import-id:all <none> 5.11-0ubuntu2.24.04.1
+2026-08-06 13:51:01 install nouveau-firmware:all <none> 20091212-0ubuntu2
+```
