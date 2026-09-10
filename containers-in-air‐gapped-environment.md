@@ -8,3 +8,6 @@ podman save
 
 podman load
 
+
+podman image save -o cothread-img.tar localhost/cothread-img:latest
+
