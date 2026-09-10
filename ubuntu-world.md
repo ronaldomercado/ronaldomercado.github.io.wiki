@@ -28,4 +28,4 @@ Some of your commands have no direct equivalent and you’ll need to write scrip
 
 The two man pages you want are dpkg-deb and dpkg-query.
 
-(source is forums.opensuse.com)[https://forums.opensuse.org/t/debian-equivalents-for-some-specific-rpm-commands/49378/2]
+[source is forums.opensuse.com](https://forums.opensuse.org/t/debian-equivalents-for-some-specific-rpm-commands/49378/2)
